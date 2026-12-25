@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import 'devextreme/dist/css/dx.material.blue.light.compact.css';
+import 'devextreme/dist/css/dx.fluent-next.blue.light.compact.css';
 import { DxChart, DxSeries, DxLegend, DxCommonPaneSettings, DxSize } from 'devextreme-vue/chart';
 import { getDataSource } from '../data';
 
